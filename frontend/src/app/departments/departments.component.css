@@ -1,0 +1,202 @@
+.departments-page {
+  padding: 2rem;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.departments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.text-gradient {
+  font-size: 2.5rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.light-theme .search-input {
+  border: 1px solid var(--card-border-light);
+  background: var(--card-bg-light);
+  color: var(--text-light);
+}
+
+.dark-theme .search-input {
+  border: 1px solid var(--card-border-dark);
+  background: var(--card-bg-dark);
+  color: var(--text-dark);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 10px rgba(109, 40, 217, 0.5);
+}
+
+.add-department-button {
+  background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.add-department-button:hover {
+  box-shadow: 0 0 20px rgba(109, 40, 217, 0.5);
+  transform: translateY(-2px);
+}
+
+.departments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.department-card {
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1), 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.light-theme .department-card {
+  background: var(--card-bg-light);
+  border: 1px solid var(--card-border-light);
+}
+
+.dark-theme .department-card {
+  background: var(--card-bg-dark);
+  border: 1px solid var(--card-border-dark);
+}
+
+.department-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(109, 40, 217, 0.2), 0 0 15px rgba(109, 40, 217, 0.1);
+  border-color: rgba(109, 40, 217, 0.3);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.light-theme .card-header {
+  border-bottom: 1px solid var(--card-border-light);
+}
+
+.dark-theme .card-header {
+  border-bottom: 1px solid var(--card-border-dark);
+}
+
+.card-header h3 {
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+.department-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-size: 1.2rem;
+}
+
+.light-theme .department-actions button {
+  color: var(--text-light-secondary);
+}
+
+.dark-theme .department-actions button {
+  color: var(--text-dark-secondary);
+}
+
+.department-actions button:hover {
+  color: var(--primary-color);
+  background: rgba(109, 40, 217, 0.1);
+}
+
+.description {
+  font-size: 1rem;
+  flex-grow: 1;
+  margin-bottom: 1.5rem;
+}
+
+.light-theme .description {
+  color: var(--text-light-secondary);
+}
+
+.dark-theme .description {
+  color: var(--text-dark-secondary);
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 1.5rem;
+}
+
+.light-theme .card-footer {
+  border-top: 1px solid var(--card-border-light);
+}
+
+.dark-theme .card-footer {
+  border-top: 1px solid var(--card-border-dark);
+}
+
+.footer-item {
+  text-align: center;
+}
+
+.footer-label {
+  display: block;
+  font-size: 0.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.light-theme .footer-label {
+  color: var(--text-light-secondary);
+}
+
+.dark-theme .footer-label {
+  color: var(--text-dark-secondary);
+}
+
+.footer-value {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
